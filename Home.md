@@ -9,7 +9,8 @@
     * Texas
     * Willafjord
 * Add key to song title
-* Lowercase part names
-* Don't autogenerate parts, only create new one upon seeing P:
 
 ## Done
+
+* Lowercase part names
+* Don't autogenerate parts, only create new one upon seeing P:
